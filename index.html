@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oh Noir! · Hidden café in San Fernando, La Union</title>
+  <meta name="description" content="Oh Noir is a small, warm hidden café on a second floor in San Fernando City, La Union. House specialty lattes from ₱190, quiet tables, and a room you can reserve for your event." />
+  <meta name="theme-color" content="#120D0A" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Oh Noir! · Sip and Connect" />
+  <meta property="og:description" content="A hidden second-floor café across from the church in San Fernando, La Union." />
+  <meta property="og:url" content="https://ryee10.github.io/ohnoir/" />
+  <meta property="og:image" content="https://ryee10.github.io/ohnoir/img/hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="./img/hero.jpg" fetchpriority="high" />
+  <script type="module" crossorigin src="./assets/index-DknT0L6P.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B5EbGKUd.css">
+</head>
+<body>
+  <img class="stage-poster" src="./img/hero.jpg" alt="" aria-hidden="true" fetchpriority="high" />
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="stage-dim" aria-hidden="true"></div>
+  <div class="stage-load" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="Oh Noir, back to top"><img src="./img/wordmark.png" alt="Oh Noir!" width="560" height="312" /></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#room">The room</a>
+      <a href="#events">Events</a>
+      <a href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <a class="btn btn--small" href="#visit">Find us</a>
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-sheet" aria-label="Open sections menu"><span></span><span></span></button>
+  </header>
+
+  <!-- phones and tablets: the section links, opened from the header button -->
+  <div class="nav-sheet" id="nav-sheet" inert>
+    <nav class="nav-sheet__links" aria-label="Sections">
+      <a href="#menu">Menu</a>
+      <a href="#room">The room</a>
+      <a href="#events">Events</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <div class="nav-sheet__contact">
+      <a class="btn" href="tel:+639686785063">Call 0968 678 5063</a>
+      <a class="link" href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">Instagram @ohnoirrr</a>
+    </div>
+  </div>
+
+  <main id="page">
+    <section id="story" aria-label="The Oh Noir story">
+      <div class="beat beat--left beat--hero">
+        <p class="kicker"><img class="bean-ico" src="./img/bean.webp" alt="" /> Hidden café · San Fernando, La Union</p>
+        <h1>Sip and connect, one floor above the city.</h1>
+        <p class="lede">A small, warm café up a flight of stairs, across from the church. Easy to miss. Hard to leave.</p>
+        <div class="beat__actions">
+          <a class="btn" href="#visit">Find the stairs</a>
+          <a class="link" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="beat beat--right">
+        <h2>Every cup is pulled slow and poured warm.</h2>
+        <p>Espresso, steamed milk and a little patience. Your latte is made the moment you order it.</p>
+      </div>
+      <div class="beat beat--left beat--desk">
+        <h2>Five house specials, from muscovado to honey.</h2>
+        <p>Muscolatte, Brocolatte, Creamy Vanilla, Orecano and the BTN Honey Latte. ₱190 to ₱195.</p>
+      </div>
+    </section>
+
+    <section id="explore" aria-label="Explore the cup in 3D">
+      <div class="explore__drag" aria-label="Swipe or drag sideways to spin the cup"></div>
+      <div class="explore__ui">
+        <h2>Turn the cup.</h2>
+        <p><span class="say-mouse">Drag to spin it, then try it under each light.</span><span class="say-touch">Swipe sideways to spin it, tap a bean to read it, then try each light.</span> This is how it looks on your table upstairs.</p>
+        <div class="light-modes" role="group" aria-label="Lighting">
+          <button type="button" data-light="lamp" aria-pressed="true">Lamp light</button>
+          <button type="button" data-light="after" aria-pressed="false">After hours</button>
+          <button type="button" data-light="sunset" aria-pressed="false">La Union sunset</button>
+        </div>
+        <p class="explore__hint"><span aria-hidden="true">⟷</span> <span class="say-mouse">Drag the cup</span><span class="say-touch">Swipe the cup</span></p>
+      </div>
+      <button type="button" class="hotspot is-hidden" data-hotspot="crema" aria-expanded="false"><img class="bean-ico" src="./img/bean.webp" alt="" /><span>Latte art on every cup</span></button>
+      <button type="button" class="hotspot is-hidden" data-hotspot="handle" aria-expanded="false"><img class="bean-ico" src="./img/bean.webp" alt="" /><span>Made for slow afternoons</span></button>
+      <button type="button" class="hotspot is-hidden" data-hotspot="saucer" aria-expanded="false"><img class="bean-ico" src="./img/bean.webp" alt="" /><span>House specials from ₱190</span></button>
+    </section>
+
+    <section class="impact panel" aria-label="About Oh Noir">
+      <p class="impact__line" data-reveal>No big sign out front. Just a staircase, a warm lamp, and a seat that's yours for the afternoon.</p>
+    </section>
+
+    <section id="menu" class="menu-orbix" aria-label="Oh Noir Menu">
+      <div class="menu-orbix__header" data-reveal>
+        <div>
+          <p class="kicker"><img class="bean-ico" src="./img/bean.webp" alt="" /> 22 drinks · 5 categories</p>
+          <h2>The menu</h2>
+        </div>
+        <div class="menu-orbix__header-right">
+          <p><span class="say-ring">Drag any ring to orbit, hover a card to read it, or filter by category below.</span><span class="say-swipe">Tap a drink on the ring to see it below, or pick a category and swipe through the cards. Or open the full list.</span></p>
+          <button type="button" class="menu-orbix__index-btn" data-menu-open aria-expanded="false">
+            <img class="bean-ico" src="./img/bean.webp" alt="" />
+            <span>Full list (22)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="menu-orbix__stage">
+        <div class="menu-orbix__backdrop" aria-hidden="true">
+          <span class="menu-orbix__watermark-sub">22 DRINKS · 5 CATEGORIES · DRAG TO ORBIT</span>
+          <span class="menu-orbix__watermark">OH NOIR</span>
+        </div>
+
+        <div class="menu-orbix__canvas-wrap"></div>
+
+        <aside class="menu-orbix__preview" data-menu-ui aria-live="polite">
+          <div class="menu-orbix__preview-media">
+            <img data-preview-art alt="Muscolatte, Specialty" width="1200" height="896" />
+          </div>
+          <div class="menu-orbix__preview-top">
+            <span class="menu-orbix__preview-cat">
+              <img class="bean-ico" src="./img/bean.webp" alt="" />
+              <span data-preview-cat>Specialty</span>
+            </span>
+            <div class="menu-orbix__preview-meta">
+              <span class="menu-orbix__preview-code" data-preview-code>01 / 22</span>
+              <button type="button" class="menu-orbix__pin" data-preview-pin hidden title="Unpin drink">Pinned ×</button>
+            </div>
+          </div>
+          <div class="menu-orbix__preview-body">
+            <div class="menu-orbix__preview-row">
+              <h3 data-preview-title>Muscolatte</h3>
+              <span class="menu-orbix__preview-price" data-preview-price>₱190</span>
+            </div>
+            <p data-preview-note>Espresso and milk sweetened with dark muscovado.</p>
+          </div>
+        </aside>
+
+        <div class="menu-orbix__hint" aria-hidden="true">
+          <span>⟷ Drag rings to orbit</span>
+          <span>·</span>
+          <span>Click a card to pin</span>
+        </div>
+
+        <nav class="menu-orbix__filters" data-menu-ui role="group" aria-label="Filter menu by category"></nav>
+      </div>
+
+      <div class="menu-orbix__fallback" hidden></div>
+
+      <div class="menu-drawer" data-menu-ui hidden role="dialog" aria-modal="true" aria-label="Full Oh Noir Menu">
+        <div class="menu-drawer__scrim" data-menu-close></div>
+        <div class="menu-drawer__panel">
+          <div class="menu-drawer__head">
+            <div>
+              <span class="menu-drawer__kicker">Oh Noir! · Complete Board</span>
+              <h3>All 22 drinks</h3>
+            </div>
+            <button type="button" class="menu-drawer__close" data-menu-close aria-label="Close menu list">Close ×</button>
+          </div>
+          <div class="menu-drawer__body" data-lenis-prevent></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="room" class="room panel">
+      <!-- a real photo of the room: a still from the café's own footage (assets/videos/ohnoir-room-raw.mov at 0.5 s) -->
+      <figure class="room__img" data-reveal>
+        <img src="./img/room.webp" alt="Guests watching a film on the projector screen in the room upstairs, under purple and blue lights" loading="lazy" width="1872" height="1052" />
+      </figure>
+      <div class="room__text" data-reveal>
+        <h2>The room upstairs</h2>
+        <p>Oh Noir sits on a second floor with almost nothing to give it away from the street. That's the charm. Climb the stairs and the city goes quiet: small tables, warm interiors, lamps turned low.</p>
+        <p>Come to study, to talk, or to sit alone with a good cup. Nobody rushes you here.</p>
+        <dl class="facts">
+          <div><dt>2nd</dt><dd>floor, tucked away</dd></div>
+          <div><dt>5</dt><dd>house specials</dd></div>
+          <div><dt>₱190</dt><dd>for a signature latte</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="for" class="for panel">
+      <h2 class="for__title" data-reveal>Pull up a chair</h2>
+      <ul class="for__list">
+        <li data-reveal><h3>Students</h3><p>A quiet table and a cup that lasts the whole chapter.</p></li>
+        <li data-reveal><h3>Remote workers</h3><p>Close to the city center, far enough from the noise.</p></li>
+        <li data-reveal><h3>Couples</h3><p>Low light, close tables, no rush to leave.</p></li>
+        <li data-reveal><h3>Travelers</h3><p>A local secret on your way up or down La Union.</p></li>
+      </ul>
+    </section>
+
+    <!-- What's on. Dated events move from "Coming up" to "Past events" by themselves once data-end has passed
+         (src/events.js). Add a new event by copying an <article>; see README "Events". -->
+    <section id="events" class="whatson panel" aria-labelledby="whatson-title">
+      <div class="whatson__head" data-reveal>
+        <h2 id="whatson-title">What's on upstairs</h2>
+        <p>Art at the tables, holiday nights and small get-togethers. Here's what's on now, what's next, and what you missed.</p>
+      </div>
+
+      <div class="whatson__group whatson__group--now" data-reveal>
+        <h3 class="whatson__label">Happening now</h3>
+        <article class="ev ev--feature" data-weekly='[{"day":4,"from":"13:00","to":"22:00"},{"day":5,"from":"10:00","to":"24:00"}]'>
+          <button type="button" class="ev__poster" data-poster="img/events/live-doodle-portrait.webp" aria-label="Open the Live Doodle Portrait poster">
+            <img src="./img/events/live-doodle-portrait-640.webp" srcset="img/events/live-doodle-portrait-640.webp 640w, img/events/live-doodle-portrait.webp 1184w" sizes="(max-width: 900px) 78vw, 28vw" width="1184" height="1590" loading="lazy"
+              alt="Poster: Live Doodle Portrait, Lulu and Line with Oh Noir. Every Thursday and Friday. Thursday 1:00pm to 10:00pm, Friday 10:00am to 12:00 midnight. Three hand-drawn doodle portrait cards held up inside the café. 2nd floor, HJL Building, Brgy. Carlatan, City of San Fernando, La Union." />
+            <img class="ev__pin" src="./img/bean.webp" alt="" />
+          </button>
+          <div class="ev__body">
+            <p class="ev__status"><span class="ev__dot" aria-hidden="true"></span><span data-ev-status>Every Thursday and Friday</span></p>
+            <h4 class="ev__title">Live Doodle Portrait</h4>
+            <p class="ev__with">A weekly collab with Lulu &amp; Line</p>
+            <p class="ev__copy">Grab a seat and a latte while Lulu &amp; Line draw you, solo or with your date. You go home with a little doodle portrait card.</p>
+            <dl class="ev__sched">
+              <div><dt>Thursday</dt><dd>1:00pm to 10:00pm</dd></div>
+              <div><dt>Friday</dt><dd>10:00am to midnight</dd></div>
+            </dl>
+            <div class="ev__actions">
+              <a class="btn" href="#visit">Find the stairs</a>
+              <a class="link" href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">Ask us on Instagram</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="whatson__group whatson__group--next" data-reveal>
+        <h3 class="whatson__label">Coming up</h3>
+        <div class="whatson__list" data-ev-upcoming>
+          <article class="ev ev--dated" data-start="2026-12-12T00:00:00+08:00" data-end="2026-12-13T04:00:00+08:00">
+            <button type="button" class="ev__poster" data-poster="img/events/paskuhan-2026.webp" aria-label="Open the Paskuhan sa Oh Noir poster">
+              <img src="./img/events/paskuhan-2026-640.webp" srcset="img/events/paskuhan-2026-640.webp 640w, img/events/paskuhan-2026.webp 1194w" sizes="(max-width: 900px) 8.5rem, 15rem" width="1194" height="1496" loading="lazy"
+                alt="Poster: Paskuhan sa Oh Noir. A Christmas tree hung with a Christmas postcard, a gingerbread man in a Santa hat, a film projector and an Oh Noir ornament. 12/12/26, Oh Noir, Carlatan, San Fernando, La Union." />
+              <img class="ev__pin" src="./img/bean.webp" alt="" />
+            </button>
+            <div class="ev__body">
+              <p class="ev__date"><time datetime="2026-12-12"><span class="ev__day">12</span><span class="ev__mon">Dec</span></time><span class="ev__count" data-ev-count data-weekday="Saturday">Saturday</span></p>
+              <h4 class="ev__title">Paskuhan sa Oh Noir</h4>
+              <p class="ev__with">Our Christmas party</p>
+              <p class="ev__copy">Three surprises hang on the tree: a Christmas postcard, a gingerbread man and a little film projector. Follow @ohnoirrr to find out what each one means and what time to come up.</p>
+              <div class="ev__actions">
+                <a class="link" href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">Get the details on Instagram</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="whatson__none" data-ev-upcoming-empty hidden>The next night is being planned. Follow <a href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">@ohnoirrr</a> to hear about it first.</p>
+      </div>
+
+      <div class="whatson__group whatson__group--past" data-reveal>
+        <h3 class="whatson__label">Past events</h3>
+        <div class="whatson__list" data-ev-past>
+          <article class="ev ev--dated" data-start="2026-10-31T00:00:00+08:00" data-end="2026-11-01T04:00:00+08:00">
+            <button type="button" class="ev__poster" data-poster="img/events/halloween-2026.webp" aria-label="Open the Halloween Costume Party poster">
+              <img src="./img/events/halloween-2026.webp" width="673" height="885" loading="lazy"
+                alt="Poster: Halloween Costume Party at Oh Noir. You're invited. A green flying saucer beams down over dark city towers on a purple sky. Date: October 31, 2026. Address: Carlatan, San Fernando. Bring your best costume. DJ Enzo and DJ Dupree." />
+              <img class="ev__pin" src="./img/bean.webp" alt="" />
+            </button>
+            <div class="ev__body">
+              <p class="ev__date"><time datetime="2026-10-31"><span class="ev__day">31</span><span class="ev__mon">Oct</span></time></p>
+              <h4 class="ev__title">Halloween Costume Party</h4>
+              <p class="ev__with">With DJ Enzo and DJ Dupree</p>
+            </div>
+          </article>
+        </div>
+        <div class="whatson__slot" data-ev-past-empty>
+          <img class="ev__pin" src="./img/bean.webp" alt="" />
+          <p>Nights we've already had get pinned here, posters and all.</p>
+        </div>
+      </div>
+
+      <p class="whatson__own" data-reveal>Planning a night of your own? <a class="link" href="#reserve">Reserve the room</a></p>
+    </section>
+
+    <section id="visit" class="visit panel">
+      <div class="visit__text" data-reveal>
+        <h2>Find the stairs</h2>
+        <ol class="steps">
+          <li>Head to Our Lady of Immaculate Conception in San Fernando City.</li>
+          <li>Stand at the church and look directly across the street.</li>
+          <li>Look up. We're on the second floor, a short walk from Lorma Hospital.</li>
+        </ol>
+        <dl class="visit__info">
+          <div><dt>Call or text</dt><dd><a href="tel:+639686785063">0968 678 5063</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">@ohnoirrr</a></dd></div>
+          <div><dt>Hours</dt><dd>Message us on Instagram for today's hours.</dd></div>
+        </dl>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Oh+Noir+cafe+San+Fernando+La+Union" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div class="visit__map" data-reveal>
+        <iframe title="Map of the area around Lorma Hospital, San Fernando, La Union" src="https://www.google.com/maps?q=Lorma+Medical+Center,+San+Fernando,+La+Union&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <img class="visit__pin bean-ico" src="./img/bean.webp" alt="" />
+        <a class="visit__map-tap" href="https://www.google.com/maps/search/?api=1&query=Oh+Noir+cafe+San+Fernando+La+Union" target="_blank" rel="noopener" aria-label="Open the map in Google Maps"><span>Tap to open the map</span></a>
+      </div>
+    </section>
+
+    <section id="reserve" class="events panel">
+      <div class="events__intro" data-reveal>
+        <h2>Reserve the room for your event</h2>
+        <p>Birthdays, small meetups, a quiet celebration with the people who matter. Tell us what you have in mind and we'll reply by text.</p>
+      </div>
+      <form class="events__form" id="event-form" data-reveal novalidate>
+        <label>Your name<input name="name" type="text" autocomplete="name" required /></label>
+        <label>Date<input name="date" type="date" required /></label>
+        <label>Guests
+          <select name="guests" required>
+            <option value="">Choose</option>
+            <option>2 to 5</option>
+            <option>6 to 10</option>
+            <option>11 to 20</option>
+            <option>More than 20</option>
+          </select>
+        </label>
+        <label>Occasion<input name="occasion" type="text" placeholder="Birthday, meetup, study group" /></label>
+        <label class="span-notes">Anything else<textarea name="notes" rows="2" placeholder="Time, setup, drinks for the group"></textarea></label>
+        <p class="form__error span-2" role="alert" hidden>Please add your name, a date and the number of guests.</p>
+        <div class="span-2 form__actions">
+          <button class="btn" type="submit">Send request</button>
+          <span class="form__note">Opens a text to 0968 678 5063 with your details filled in.</span>
+        </div>
+      </form>
+      <div class="events__done" id="event-done" hidden aria-live="polite">
+        <h3>Your request is ready to send.</h3>
+        <p>Your messages app should have opened with everything filled in. If it didn't, copy the message below and text it to <a href="sms:+639686785063">0968 678 5063</a> or send it to <a href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">@ohnoirrr</a> on Instagram.</p>
+        <pre class="events__msg" id="event-msg"></pre>
+        <div class="form__actions"><button class="btn" type="button" id="event-copy">Copy message</button><button class="link" type="button" id="event-reset">Start over</button></div>
+      </div>
+    </section>
+
+    <section class="follow" aria-label="Follow Oh Noir on Instagram">
+      <a class="follow__link" href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener" data-reveal>
+        <span class="follow__small">Follow along</span>
+        <span class="follow__handle">@ohnoirrr</span>
+      </a>
+    </section>
+
+    <footer class="stage-cover footer">
+      <div class="footer__brand">
+        <img src="./img/wordmark.png" alt="Oh Noir!" width="560" height="312" loading="lazy" />
+        <p>Sip and Connect.</p>
+      </div>
+      <div class="footer__cols">
+        <div><h3>Visit</h3><p>Second floor, across from Our Lady of Immaculate Conception, near Lorma Hospital, San Fernando City, La Union</p></div>
+        <div><h3>Contact</h3><p><a href="tel:+639686785063">0968 678 5063</a><br /><a href="sms:+639686785063">Send a text</a></p></div>
+        <div><h3>Follow</h3><p><a href="https://www.instagram.com/ohnoirrr" target="_blank" rel="noopener">Instagram @ohnoirrr</a></p></div>
+      </div>
+      <p class="footer__fine">© <span id="year">2026</span> Oh Noir! · San Fernando City, La Union</p>
+    </footer>
+  </main>
+
+  <!-- event posters open full size here -->
+  <dialog class="poster-view" id="poster-view" aria-label="Event poster">
+    <img alt="" />
+    <button type="button" class="poster-view__close">Close ×</button>
+  </dialog>
+
+</body>
+</html>
